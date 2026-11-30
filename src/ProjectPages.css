@@ -1,0 +1,156 @@
+.project-pages {
+  line-height: 1.6;
+}
+
+.project-pages :is(h1, h2, h3) {
+  color: inherit;
+  line-height: 1.2;
+}
+
+.project-pages .site-header {
+  padding: 20px max(5%, calc((100% - 1100px) / 2));
+}
+
+.project-pages .logo {
+  font-size: 24px;
+}
+
+.project-pages .site-header nav a.active {
+  font-weight: bold;
+}
+
+.project-pages .site-header nav button {
+  padding-inline: 0;
+  border: 0;
+  background: transparent;
+}
+
+.project-pages .site-header nav button:hover:not(:disabled) {
+  background: transparent;
+  text-decoration: underline;
+}
+
+.project-pages .page-heading {
+  padding: 50px 0 25px;
+}
+
+.project-pages .section {
+  padding: 40px 0;
+}
+
+.project-pages .card-grid {
+  gap: 20px;
+  padding: 0 0 50px;
+}
+
+.project-pages .card {
+  gap: 0;
+  padding: clamp(16px, 2.5vw, 25px);
+  border-color: #ddd;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.project-pages .card img {
+  height: 200px;
+  margin-bottom: 15px;
+}
+
+.project-pages .card p {
+  margin: 1em 0;
+}
+
+.project-pages main :is(.button, button) {
+  padding: 12px min(4vw, 20px);
+  border: 0;
+  border-radius: 5px;
+  font-weight: normal;
+}
+
+.project-pages .contact-box,
+.project-pages .account-section {
+  border-color: #ddd;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.project-pages .contact-box {
+  max-width: 550px;
+  margin: 0 auto;
+  padding: clamp(20px, 5vw, 30px);
+}
+
+.project-pages .account-section {
+  max-width: 420px;
+  margin: 30px auto;
+  padding: 24px;
+}
+
+.project-pages :is(.contact-box, .account-section) form {
+  display: block;
+  margin-top: 0;
+}
+
+.project-pages label {
+  display: block;
+  margin-top: 15px;
+}
+
+.project-pages :is(input, select, textarea) {
+  margin-top: 5px;
+  padding: 10px;
+  border-color: #999;
+  border-radius: 4px;
+}
+
+.project-pages main form button {
+  margin-top: 20px;
+}
+
+.project-pages .skill-page {
+  max-width: 800px;
+  padding: 50px 0;
+}
+
+.project-pages .skill-page > img {
+  max-height: none;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+.project-pages .skill-page section {
+  margin: 35px 0;
+}
+
+.project-pages .safety-note {
+  margin: 30px 0;
+  border-color: #9b7100;
+  border-radius: 0;
+  background: #fff3cd;
+}
+
+.project-pages .source {
+  border-color: #ccc;
+}
+
+.project-pages .source a,
+.project-pages :is(.success, .error) {
+  font-weight: bold;
+}
+
+.project-pages .site-footer {
+  margin-top: 50px;
+  padding: 25px;
+  background: #17271f;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .project-pages .card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .project-pages .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgb(0 0 0 / 12%);
+  }
+}
