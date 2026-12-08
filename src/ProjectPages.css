@@ -19,16 +19,18 @@
   font-weight: bold;
 }
 
+/*
 .project-pages .site-header nav button {
   padding-inline: 0;
   border: 0;
   background: transparent;
-}
+  }
 
 .project-pages .site-header nav button:hover:not(:disabled) {
   background: transparent;
   text-decoration: underline;
 }
+*/
 
 .project-pages .page-heading {
   padding: 50px 0 25px;
